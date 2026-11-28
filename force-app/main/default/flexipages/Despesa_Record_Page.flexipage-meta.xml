@@ -113,6 +113,12 @@
             </fieldInstance>
         </itemInstances>
         <itemInstances>
+            <componentInstance>
+                <componentName>flexipage:blankSpace</componentName>
+                <identifier>flexipage_blankSpace</identifier>
+            </componentInstance>
+        </itemInstances>
+        <itemInstances>
             <fieldInstance>
                 <fieldInstanceProperties>
                     <name>uiBehavior</name>
@@ -194,6 +200,16 @@
                 </fieldInstanceProperties>
                 <fieldItem>Record.Recorrencia__c</fieldItem>
                 <identifier>RecordRecorrencia_cField</identifier>
+            </fieldInstance>
+        </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.Data_Extracao__c</fieldItem>
+                <identifier>RecordData_Extracao_cField</identifier>
             </fieldInstance>
         </itemInstances>
         <name>Facet-677672d4-cfe5-4a17-8cef-c619c8986c15</name>
