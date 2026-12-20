@@ -299,7 +299,7 @@ aws iam attach-role-policy --role-name despesas-mcp-lambda-role \
 # 4. Criar a função (layer da Web Adapter — ARN varia por região, confirme a versão atual)
 aws lambda create-function \
   --region <region> --function-name despesas-mcp-server \
-  --runtime nodejs22.x --handler run.sh \
+  --runtime nodejs26.x --handler run.sh \
   --role arn:aws:iam::<account-id>:role/despesas-mcp-lambda-role \
   --layers arn:aws:lambda:<region>:753240598075:layer:LambdaAdapterLayerX86:28 \
   --timeout 30 --memory-size 512 --zip-file fileb://dist/function.zip \
